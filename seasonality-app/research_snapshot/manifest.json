@@ -1,0 +1,231 @@
+{
+  "as_of": "2026-11-30",
+  "research_years": [
+    2006,
+    2025
+  ],
+  "stability_split": 2016,
+  "universe": [
+    "SPY",
+    "QQQ",
+    "TLT",
+    "AAPL",
+    "JPM",
+    "AIQ",
+    "FEZ",
+    "XLE",
+    "XLB",
+    "XLF",
+    "XLI",
+    "XLP",
+    "XLY",
+    "XLV",
+    "XLK",
+    "XLC",
+    "XLU"
+  ],
+  "cash_proxy": "BIL",
+  "sources": [
+    {
+      "ticker": "SPY",
+      "fetched_at": "2026-11-30T20:37:10.318039+00:00",
+      "daily_start": "1993-01-29",
+      "daily_end": "2026-11-27",
+      "daily_rows": 8516,
+      "raw_frame_sha256": "fa152c6357cf3ea94a79b0dd68338b19deeb539c91d1ad2cc778432af2f40711",
+      "warning": ""
+    },
+    {
+      "ticker": "QQQ",
+      "fetched_at": "2026-11-30T20:39:58.095708+00:00",
+      "daily_start": "1999-03-10",
+      "daily_end": "2026-11-27",
+      "daily_rows": 6974,
+      "raw_frame_sha256": "4e1d7781bc03f2d5ce5fc78574d9cecfb6328c8faacc19a1ce6687f039e989b5",
+      "warning": ""
+    },
+    {
+      "ticker": "TLT",
+      "fetched_at": "2026-11-30T20:40:05.191107+00:00",
+      "daily_start": "2002-07-30",
+      "daily_end": "2026-11-27",
+      "daily_rows": 6123,
+      "raw_frame_sha256": "c18e1808ef6977290c95f9b2c0cdf2c2b52cd6cb291117955c91be3f0e39d5fb",
+      "warning": ""
+    },
+    {
+      "ticker": "AAPL",
+      "fetched_at": "2026-11-30T20:40:05.716542+00:00",
+      "daily_start": "1980-12-12",
+      "daily_end": "2026-11-27",
+      "daily_rows": 11583,
+      "raw_frame_sha256": "6f4c849047b57fad8e97a4555964f7b34a44d354f2784275ba46759953d491fb",
+      "warning": ""
+    },
+    {
+      "ticker": "JPM",
+      "fetched_at": "2026-11-30T20:40:06.480627+00:00",
+      "daily_start": "1980-03-17",
+      "daily_end": "2026-11-27",
+      "daily_rows": 11771,
+      "raw_frame_sha256": "38d6fadd7c427c4b62e17e51f32d0f329b0a874972cc59af1fd33fd95b44b47e",
+      "warning": ""
+    },
+    {
+      "ticker": "AIQ",
+      "fetched_at": "2026-11-30T20:40:07.311464+00:00",
+      "daily_start": "2018-05-16",
+      "daily_end": "2026-11-27",
+      "daily_rows": 2146,
+      "raw_frame_sha256": "ccd08300d7cd0fa3c94d0203731f15bbb4f3338c7f8938957e9404dc363012d8",
+      "warning": ""
+    },
+    {
+      "ticker": "FEZ",
+      "fetched_at": "2026-11-30T20:40:07.601513+00:00",
+      "daily_start": "2002-10-21",
+      "daily_end": "2026-11-27",
+      "daily_rows": 6065,
+      "raw_frame_sha256": "9c3d721d4e48a2452ef248f8164f7fcb096ac32435c3fcd75e011c62425ffb46",
+      "warning": ""
+    },
+    {
+      "ticker": "XLE",
+      "fetched_at": "2026-11-30T20:40:08.078773+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "96c4ac7e3431613ec1a8ac4038d27489174dfdcd32e387314dc0a6b37096e25e",
+      "warning": ""
+    },
+    {
+      "ticker": "XLB",
+      "fetched_at": "2026-11-30T20:40:08.656583+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "df30272e01a22fc92b733460cfc63054c07a73dbcb5c2f4512fbac0ad61b64ce",
+      "warning": ""
+    },
+    {
+      "ticker": "XLF",
+      "fetched_at": "2026-11-30T20:40:09.286857+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "1016d6ab73ed2541ceb4af600ccccbbf3388816b6cf67207eae46a1bb91899ee",
+      "warning": ""
+    },
+    {
+      "ticker": "XLI",
+      "fetched_at": "2026-11-30T20:40:09.922219+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "04e10e16229384e3086002eecf8c54790047ceb0b99cb84857563fc9cd052864",
+      "warning": ""
+    },
+    {
+      "ticker": "XLP",
+      "fetched_at": "2026-11-30T20:40:10.575170+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "29230a94f7e61d1b78bfe91e3d25d4db3727a8e5e9e0e262da7b1f6cf5de93a4",
+      "warning": ""
+    },
+    {
+      "ticker": "XLY",
+      "fetched_at": "2026-11-30T20:40:11.271824+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "a1193a8d3e393686c2d2c3b59c97a7098f57f5b7338015a9c82d9aed571a60cd",
+      "warning": ""
+    },
+    {
+      "ticker": "XLV",
+      "fetched_at": "2026-11-30T20:40:11.836798+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "35fda10b28006161dc072924641a2a1265aa48e08f3e80d609c1cf5ec5336658",
+      "warning": ""
+    },
+    {
+      "ticker": "XLK",
+      "fetched_at": "2026-11-30T20:40:12.470416+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "5a87b34e1d6c92ae3c41dd6a55092953bd95932b70dae8f19e15399c4bfc508d",
+      "warning": ""
+    },
+    {
+      "ticker": "XLC",
+      "fetched_at": "2026-11-30T20:40:13.042894+00:00",
+      "daily_start": "2018-06-19",
+      "daily_end": "2026-11-27",
+      "daily_rows": 2123,
+      "raw_frame_sha256": "59f8db6a24f1f9df3df1e5a6a9d40d5ddd4bcead6d65eb3a6d511171aeb6e9d3",
+      "warning": ""
+    },
+    {
+      "ticker": "XLU",
+      "fetched_at": "2026-11-30T20:40:13.495436+00:00",
+      "daily_start": "1998-12-22",
+      "daily_end": "2026-11-27",
+      "daily_rows": 7026,
+      "raw_frame_sha256": "e0534dd4334ab906197c97511c996a376f20d5dd94869b514303ce46d3920de4",
+      "warning": ""
+    },
+    {
+      "ticker": "BIL",
+      "fetched_at": "2026-11-30T20:40:14.083256+00:00",
+      "daily_start": "2007-05-30",
+      "daily_end": "2026-11-27",
+      "daily_rows": 4907,
+      "raw_frame_sha256": "90b71b7fe00efeabdd593b082d4fabcb6ffdafc32b1030ddba45e30d86330447",
+      "warning": ""
+    }
+  ],
+  "created_at": "2026-11-30T20:40:16.523617+00:00",
+  "files": {
+    "backtests.csv": "df920c9e73f5c603c953777f408d72322c862a3fe7e186856d9d55861f0ced18",
+    "halloween.csv": "611cff6f7eed1ee6d0b8f65390a1adb1385ee82b77c24e2ffc034a316be6ec91",
+    "monthly_adjusted.csv": "e9f01cb59f11d2d858f7d462dd582f0373adfd3040c69383cd1c609ea5fa01df",
+    "monthly_price.csv": "53177d9853a3f069742a110c3007275aa36eaacaa463181a22b05b544ca5975c",
+    "screen.csv": "3824453c78fd8273424f3a18496989d0861d748f2e3c1174f41faea88bfd758a",
+    "walk_forward_AAPL_halloween.csv": "68cb9fee7dfd0dca1513f834e83cfa75b33a1e7e3f50418d51a3ed1b51247203",
+    "walk_forward_AAPL_learned.csv": "05e4ef252481a6104fdd430ee18035a3f9fb9504b07f52081aba56b473f15369",
+    "walk_forward_FEZ_halloween.csv": "b93e21d34c3efb3e4ec843198c6a88c82a3ee212c00177a00ee35132848d9699",
+    "walk_forward_FEZ_learned.csv": "af8353560db6fe7ea5ed348a86a7f46ff60a1d30a58f5cba6cc5c6888a99c62c",
+    "walk_forward_JPM_halloween.csv": "503acd98fabb49d2f29e4e2f82696688a170f905ceee59d5cfe3c2efe4efd578",
+    "walk_forward_JPM_learned.csv": "5acf7683072babbc9b2e6b5a7d3a241319004d4120928ff867db9832c149f942",
+    "walk_forward_QQQ_halloween.csv": "a266cb950e4693c5b93016d5b1342e9dbc73309b44dcf66bad0491c1628da8c8",
+    "walk_forward_QQQ_learned.csv": "d93f0775a164f99dc8a275608131837876d1ee1895bb41c36c178590fcae5872",
+    "walk_forward_SPY_halloween.csv": "9999cd241d89e4e4c3de3b6d717876c87d3b9c8db8f9f861048875e04542f2a1",
+    "walk_forward_SPY_learned.csv": "78b2008f446998674a290f7d8b54472e209f97fab655d55a50d96fd091c31af1",
+    "walk_forward_TLT_halloween.csv": "7ebef7eaa21ec7ee67e27cad5e070c2397a8901c2176c76edcd4f952b3fb797d",
+    "walk_forward_TLT_learned.csv": "0f738bcdc09c9e7dc4d29957d706baaf983767bda97a605041708e909fc88905",
+    "walk_forward_XLB_halloween.csv": "ac67f5712b54c252c71201af2fa36484b10eaf9b7e8f317b488e272d202bc9c2",
+    "walk_forward_XLB_learned.csv": "d39173d863fbdffb5c498046eafdb3d4bd2afd2f2503aedc384f8cc8cdc91021",
+    "walk_forward_XLE_halloween.csv": "f06cf96edcf8f1be82fe3bd6a95b6930b59f06ba564b813a29ae0c17df8f26e7",
+    "walk_forward_XLE_learned.csv": "c9070d3229aa88975f2abd3cc4334b69814e5f5fa8e035427c00d65a08d880f4",
+    "walk_forward_XLF_halloween.csv": "4560013cb5807b04ab40d769bc0228003bb8efbabbc4891ab37afae6f946d18d",
+    "walk_forward_XLF_learned.csv": "3f112efdede2e78b12ef20e9b7d1c8089e611f462322a60cce578cf642c18b5f",
+    "walk_forward_XLI_halloween.csv": "7b7a3fb9024971b992327a5313a4b3018b28c1699946c4391da6de9092fd2c7e",
+    "walk_forward_XLI_learned.csv": "2a803ade3b9aab2a2e2f9d2276c41dd1de8097c876913f87665183084cae884f",
+    "walk_forward_XLK_halloween.csv": "4af688d5f96607c698d15efe8fa438fd16a5ea5f937cbd3939458815687a571b",
+    "walk_forward_XLK_learned.csv": "6095cb1c27d44d43f4de674743b4fd56ce82830400e64071f3fe1bbfcb9906dd",
+    "walk_forward_XLP_halloween.csv": "c398d9bcc07f3f559b0c9411ccb6aa752dc752cfe5ac5995bad743cd982d53c3",
+    "walk_forward_XLP_learned.csv": "bd8ff63ddfbb5aa4e11b02b1a4175ecf7e1b17ef8bce62a05fe10df5a96dcdcf",
+    "walk_forward_XLU_halloween.csv": "42e07db3b7902ec3ea8a983d335371c978671a6ad95a2819741900c53955632d",
+    "walk_forward_XLU_learned.csv": "881b1c6efa5ef33350bf7c464c1a0433408c4080d2b93f7df949ca172e9e1eb1",
+    "walk_forward_XLV_halloween.csv": "5ea5fa290b610fe1992007fa3f8c7c9b6405fbac80ba422b2bd28071d8564f9a",
+    "walk_forward_XLV_learned.csv": "2e24f4aef915ffcb3d3c7db17155f258ac817ff2769ff1be9365429cf9ebec9b",
+    "walk_forward_XLY_halloween.csv": "5fa2391c12260a5d9451d179b7d2ee2d78467bd2a148f04c381c863353efd50e",
+    "walk_forward_XLY_learned.csv": "4336e3fb1f47155f9969a5e2b49b5f2a368b7d580040447a72fe45b02cbb9669",
+    "yahoo_validation.csv": "41f9c6c16e688ee9bf084108914722ccd4891d0ee8a48acc359ec4e719497cd8"
+  }
+}

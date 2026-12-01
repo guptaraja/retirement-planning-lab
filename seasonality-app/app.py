@@ -71,6 +71,14 @@ st.markdown('<div class="eyebrow">A CALENDAR VIEW OF THE MARKET</div>', unsafe_a
 st.title('Find the pattern in the past.')
 st.markdown('<div class="lead">Explore monthly returns across years, stocks, and ETFs.</div>', unsafe_allow_html=True)
 
+workspace = st.sidebar.selectbox('Workspace', ['Seasonality explorer', 'Universe research',
+    'Yahoo validation', 'Walk-forward test', 'Portfolio risk', 'Methodology & findings'], key='workspace')
+st.sidebar.caption('Assignment universe: SPY, QQQ, TLT, AAPL, JPM, AIQ, FEZ and the 10 specified Select Sector ETFs.')
+if workspace != 'Seasonality explorer':
+    from seasonal.research_ui import render
+    render(workspace)
+    st.stop()
+
 storage = settings()
 query_ticker = st.query_params.get('ticker', 'SPY')
 try:
@@ -82,7 +90,7 @@ with st.container(border=True):
     with ticker_col:
         typed = st.text_input('Ticker', value=initial, max_chars=25, help='Yahoo symbols: SPY, QQQ, AAPL, BRK-B, ^GSPC, BTC-USD. Press Enter to load.')
     with basis_col:
-        basis_label = st.selectbox('Return basis', ['Price return', 'Dividend-adjusted'])
+        basis_label = st.selectbox('Return basis', ['Price return', 'Dividend-adjusted'], key='return_basis')
 try:
     ticker = normalize_ticker(typed)
 except ValueError as exc:
@@ -114,7 +122,7 @@ minimum = int(available.index.year.min())
 maximum = int(min(available.index.year.max(), as_of.year))
 identity = (ticker, minimum, maximum)
 if st.session_state.get('range_identity') != identity:
-    st.session_state['year_range'] = (minimum, maximum)
+    st.session_state['year_range'] = (max(minimum, maximum-10), maximum)
     st.session_state['range_identity'] = identity
 
 with st.container(border=True):
@@ -128,7 +136,7 @@ with st.container(border=True):
         st.caption('Selected calendar years')
     for column, label in zip(presets, ['3Y', '5Y', '10Y', '20Y', 'All']):
         with column:
-            first = minimum if label == 'All' else max(minimum, maximum-int(label[:-1])+1)
+            first = minimum if label == 'All' else max(minimum, maximum-int(label[:-1]))
             st.button(label, on_click=change_range, args=(first, maximum), use_container_width=True)
     if minimum == maximum:
         start = end = minimum
@@ -137,6 +145,7 @@ with st.container(border=True):
         start, end = st.slider('Year range', minimum, maximum, key='year_range', label_visibility='collapsed')
     include_mtd = st.checkbox('Include current MTD in statistics', value=False,
         help='By default, the current calendar month is excluded from monthly averages, medians and win rates.')
+    st.caption('Yahoo-style presets include both endpoint years: 10Y selects the current year and ten earlier calendar years. MTD uses completed daily closes, not intraday quotes.')
     analysis = analyze(data.frame, start, end, basis, include_mtd, as_of)
     st.caption(f'{metric} monthly {basis_label.lower()} · {start}–{end} · '+('MTD included' if include_mtd else 'Completed months only'))
     st.plotly_chart(seasonality_chart(analysis, metric), use_container_width=True,

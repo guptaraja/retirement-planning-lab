@@ -2,6 +2,39 @@
 
 Public Streamlit research app for historical monthly seasonality, built with Python, pandas and Plotly.
 
+## Assignment deliverables (November 30, 2026)
+
+- [Hosted application](https://seasonal-market-lab.streamlit.app/)
+- Source: this `seasonality-app` directory on branch `seasonal-streamlit-20261124` of `guptaraja/retirement-planning-lab`. The retirement website on the main branch is a separate application.
+- [Concise investment analysis](docs/analysis.md)
+- [Methodology and Yahoo validation](docs/methodology.md)
+- [Research sources](docs/research_sources.md)
+- [Eight-slide Investment Committee presentation](https://chatgpt.com/space/page_86329a75004c8191a4f581841a2b7706) (owner access; export or share through the presentation UI)
+- [Presentation outline and numerical evidence](docs/ic_presentation.md)
+- `validation/yahoo_observed.json`: independently observed Yahoo website values.
+- `research_snapshot/`: derived monthly returns, evidence screen, cost-sensitive backtests, cell-level validation and provenance hashes.
+
+Use the sidebar to switch among the existing explorer, universe evidence screen, Yahoo validation, walk-forward tests, portfolio risk and written findings. Research defaults to distribution-adjusted returns over 2006–2025. The live explorer and the frozen research snapshot are explicitly separate. No paid hosting or data service is required.
+
+## Reproduce the submission
+
+From this directory, install `requirements-dev.txt`, then run:
+
+```sh
+python scripts/reproduce.py
+python -m pytest -q
+```
+
+This verifies the archived outputs offline, without Yahoo network calls. To fetch a new Yahoo snapshot deliberately:
+
+```sh
+python scripts/refresh_snapshot.py --as-of YYYY-MM-DD
+```
+
+Use the actual research cutoff date in place of `YYYY-MM-DD`. This downloads full history and rewrites the derived snapshot. Revisions can change historical results. Review and update the written analysis, deck, validation capture and tests before treating a refreshed snapshot as a new submission. Historical Yahoo observations are dated evidence, not live targets. The raw daily cache remains untracked. Provenance hashes record the original daily input but cannot recreate a historical vintage after Yahoo revises it.
+
+The 10Y explorer preset matches Yahoo’s inclusive endpoint convention (2016–2026 as of this submission). MTD and annual summary policies deliberately remain more conservative than Yahoo’s live display.
+
 ## Run
 
 Python 3.12 is recommended.
